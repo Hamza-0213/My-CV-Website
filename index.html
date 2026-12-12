@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Hamza Bhatti</title>
+    <!-- External CSS gives all seven pages the same design. -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS: show the skill names side by side on the home page. -->
+    <style>
+        .skills {
+            padding: 0;
+            line-height: 1.2;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin: 2px 3px 4px 0;
+            padding: 8px 10px;
+            font-size: 14px;
+            background-color: #edf3fa;
+            color: #214b7b;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Student name and designation -->
+    <div class="header">
+        <div class="container">
+            <div class="symbol">&lt;/&gt;</div>
+            <p class="label">CURRICULUM VITAE</p>
+            <h1>Hamza Bhatti</h1>
+            <p class="designation">BS Computer Science Student</p>
+        </div>
+    </div>
+
+    <!-- The active link shows which page is open. -->
+    <div class="menu">
+        <a class="active" href="index.html">Home</a>
+        <a href="career-objective.html">Career Objective</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="personal-details.html">Personal Details</a>
+        <a href="references.html">References</a>
+    </div>
+
+    <div class="container">
+        <!-- A short overview of the CV -->
+        <div class="box overview">
+            <h2>Career Objective</h2>
+            <!-- Inline CSS changes only this paragraph. -->
+            <p style="font-size: 18px;">To improve my programming skills and become a professional software developer.</p>
+            <hr>
+            <h2>Education</h2>
+            <p>Undergraduate student in Computer Science</p>
+            <hr>
+            <h2>Skills</h2>
+            <ul class="skills">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C++</li>
+                <li>MS Office</li>
+                <li>Communication Skills</li>
+            </ul>
+        </div>
+
+        <!-- Contact information -->
+        <div class="box contact">
+            <h2>Contact Details</h2>
+            <div class="detail">
+                <div class="icon">✉︎</div>
+                <h3>Email</h3>
+                <p><a class="email-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=hrbhamza23@gmail.com" target="_blank" rel="noopener noreferrer">hrbhamza23@gmail.com</a></p>
+            </div>
+            <div class="detail">
+                <div class="icon">☎︎</div>
+                <h3>Mobile Number</h3>
+                <p>+923100778411</p>
+            </div>
+            <div class="detail">
+                <div class="icon">⌂</div>
+                <h3>Address</h3>
+                <p>Okara, Punjab, Pakistan</p>
+            </div>
+            <a class="button" href="personal-details.html">Personal Details &nbsp; &rarr;</a>
+        </div>
+    </div>
+    <footer>copyright &copy; 2026 Hamza Bhatti. All rights reserved.</footer>
+</body>
+</html>

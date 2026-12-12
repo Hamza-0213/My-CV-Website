@@ -1,0 +1,306 @@
+/* Page colors, fonts and spacing */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    background-color: #f3f6fa;
+    color: #41536b;
+}
+
+.container {
+    width: 90%;
+    max-width: 1060px;
+    margin: 0 auto;
+}
+
+.container::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+h1, h2 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+h2 {
+    margin: 0 0 13px;
+    font-size: 24px;
+    color: #112e50;
+}
+
+h3 {
+    margin: 24px 0 8px;
+    font-size: 17px;
+    color: #214b7b;
+}
+
+p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+hr {
+    margin: 25px 0;
+    border: 0;
+    border-top: 1px solid #dce3ec;
+}
+
+/* Student header */
+.header {
+    padding: 36px 0;
+    background-color: #112e50;
+    color: white;
+}
+
+.label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #b8cee9;
+}
+
+h1 {
+    margin: 9px 0 6px;
+    font-size: 50px;
+}
+
+.designation {
+    font-size: 19px;
+    color: #dae5f2;
+}
+
+/* A simple code symbol made with text, not an image */
+.symbol {
+    float: right;
+    width: 116px;
+    line-height: 116px;
+    text-align: center;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 42px;
+    background-color: #1b3c62;
+    border: 1px solid #567495;
+    border-radius: 50%;
+}
+
+/* Navigation menu */
+.menu {
+    text-align: center;
+    background-color: white;
+    border-bottom: 1px solid #dce3ec;
+    margin-bottom: 34px;
+}
+
+.menu a {
+    display: inline-block;
+    margin: 0 22px;
+    padding: 20px 6px 17px;
+    border-bottom: 3px solid white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #475972;
+}
+
+.menu .active, .menu a:hover {
+    color: #154f91;
+    border-bottom: 3px solid #215e9e;
+}
+
+/* Content boxes. The padding and border are included in the width. */
+.box {
+    box-sizing: border-box;
+    padding: 32px;
+    margin-bottom: 30px;
+    background-color: white;
+    border: 1px solid #dbe3ed;
+    border-radius: 10px;
+}
+
+/* The two home page boxes sit side by side. */
+.overview {
+    float: left;
+    width: 64%;
+}
+
+.contact {
+    float: right;
+    width: 33%;
+}
+
+.detail {
+    margin-top: 32px;
+}
+
+.detail h3 {
+    margin: 0 0 5px;
+    font-size: 14px;
+    color: #5d728d;
+}
+
+.icon {
+    float: left;
+    margin-right: 14px;
+    width: 42px;
+    line-height: 42px;
+    text-align: center;
+    font-size: 23px;
+    color: #214b7b;
+    background-color: #edf3fa;
+    border-radius: 50%;
+}
+
+.button {
+    display: block;
+    margin-top: 34px;
+    padding: 14px;
+    background-color: #163d69;
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #215e9e;
+}
+
+.email-link {
+    color: #194e87;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.email-link:hover {
+    text-decoration: underline;
+}
+
+/* Career objective, lists and details tables */
+.objective {
+    margin-top: 24px;
+    padding: 22px;
+    border-left: 4px solid #215e9e;
+    background-color: #edf3fa;
+    font-size: 20px;
+}
+
+ul, ol {
+    margin: 0;
+    padding-left: 24px;
+    line-height: 1.8;
+}
+
+table {
+    width: 100%;
+    margin-top: 22px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 16px 18px;
+    border: 1px solid #dbe3ed;
+    text-align: left;
+}
+
+th {
+    width: 32%;
+    background-color: #edf3fa;
+    color: #214b7b;
+}
+
+/* Reference names sit close to their list numbers. */
+ol h3 {
+    margin: 6px 0 6px;
+}
+
+/* Keep the two reference entries a little apart. */
+.refs li {
+    margin-bottom: 14px;
+}
+
+/* Clear the columns so the footer appears below both boxes. */
+.footer {
+    clear: both;
+    padding: 22px 0 32px;
+    border-top: 1px solid #d8e0eb;
+    font-size: 15px;
+    color: #5d7089;
+}
+
+.footer a {
+    float: right;
+    font-weight: bold;
+    text-decoration: none;
+    color: #194e87;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Use less space around links and text on smaller screens. */
+@media (max-width: 1020px) {
+    .menu a {
+        margin: 0 7px;
+        padding: 13px 0;
+        font-size: 14px;
+    }
+
+    .box {
+        padding: 22px;
+    }
+
+    th, td {
+        padding: 12px 9px;
+    }
+}
+
+/* Stack the home page boxes on phones and small tablets. */
+@media (max-width: 900px) {
+    .overview, .contact {
+        width: 100%;
+    }
+
+    .header {
+        padding: 26px 0;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .objective {
+        padding: 18px;
+        font-size: 18px;
+    }
+
+    .symbol {
+        width: 58px;
+        line-height: 58px;
+        font-size: 22px;
+    }
+
+    .menu {
+        margin-bottom: 22px;
+    }
+
+    /* Make tables easier to read on small phone screens. */
+    th, td {
+        padding: 11px 7px;
+        font-size: 14px;
+    }
+
+    th {
+        width: 36%;
+    }
+}
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #112e50;
+    color: white;
+    font-size: 14px;
+}
